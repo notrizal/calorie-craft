@@ -3,7 +3,7 @@
 Aplikasi web frontend untuk **Calorie Craft**, platform rekomendasi makanan berbasis Body Mass Index (BMI) yang membantu pengguna menghitung BMI dan menemukan resep makanan lengkap dengan informasi nutrisi sesuai kategori tubuh mereka.
 
 👉 **Live Demo:** [https://calorie-craft-frontend.netlify.app/](https://calorie-craft-frontend.netlify.app/)  
-🔗 **Backend Repository:** [notrizal/calorie-craft-backend](https://github.com/notrizal/calorie-craft-backend)
+🔗 **Backend:** [backend/](../backend) ([README Backend](../backend/README.md))
 
 ---
 
@@ -42,7 +42,7 @@ Aplikasi web frontend untuk **Calorie Craft**, platform rekomendasi makanan berb
 ## 📁 Struktur Direktori
 
 ```text
-calorie-craft-frontend/
+frontend/
 ├── dist/                          # File statis siap deploy (public root)
 │   ├── assets/images/             # Aset gambar halaman kalkulator
 │   ├── css/style.css              # Output CSS hasil build Tailwind
@@ -72,11 +72,11 @@ calorie-craft-frontend/
 
 ### Langkah-langkah
 
-1. **Clone repositori ini:**
+1. **Clone repositori monorepo dan masuk ke folder `frontend/`:**
 
    ```bash
-   git clone https://github.com/notrizal/calorie-craft-frontend.git
-   cd calorie-craft-frontend
+   git clone https://github.com/notrizal/calorie-craft.git
+   cd calorie-craft/frontend
    ```
 
 2. **Instal dependensi:**

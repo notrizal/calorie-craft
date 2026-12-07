@@ -1,10 +1,10 @@
 # Calorie Craft - Backend Service
 
-[![Backend CI & Test](https://github.com/notrizal/calorie-craft-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/notrizal/calorie-craft-backend/actions/workflows/ci.yml)
+[![Backend CI & Test](https://github.com/notrizal/calorie-craft/actions/workflows/ci.yml/badge.svg)](https://github.com/notrizal/calorie-craft/actions/workflows/ci.yml)
 
 Layanan REST API backend untuk aplikasi **Calorie Craft**, yang menyediakan endpoint untuk menghitung Body Mass Index (BMI), merekomendasikan resep makanan yang disesuaikan dengan kategori BMI menggunakan Spoonacular API, serta mengambil detail lengkap nutrisi dan instruksi resep.
 
-🔗 **Frontend Repository:** [notrizal/calorie-craft-frontend](https://github.com/notrizal/calorie-craft-frontend)  
+🔗 **Frontend:** [frontend/](../frontend) ([README Frontend](../frontend/README.md))  
 🌐 **Frontend Live Demo:** [https://calorie-craft-frontend.netlify.app/](https://calorie-craft-frontend.netlify.app/)
 
 ---
@@ -16,7 +16,7 @@ Layanan REST API backend untuk aplikasi **Calorie Craft**, yang menyediakan endp
 - **Detail Resep (`GET /api/recipes/:id`)**: Mengambil informasi lengkap resep berdasarkan ID, termasuk daftar bahan, instruksi langkah demi langkah, fakta nutrisi, *Spoonacular Score*, dan *Health Score*.
 - **Validasi Input Ketat**: Middleware validasi berbasis [Joi](https://joi.dev/) (`convert: false`, `abortEarly: false`) yang mengembalikan detail error per field dengan status `422`.
 - **Konfigurasi CORS Terkontrol**: Membatasi akses ke origin frontend yang terdaftar (`http://localhost:5500`, `http://127.0.0.1:5500`, dan `https://calorie-craft-frontend.netlify.app`).
-- **Unit & Integration Testing + CI**: Pengujian otomatis menggunakan Jest, Supertest, dan Nock pada `controllers`, `services`, `routes`, dan `middleware`, serta terintegrasi dengan GitHub Actions (`.github/workflows/ci.yml`).
+- **Unit & Integration Testing + CI**: Pengujian otomatis menggunakan Jest, Supertest, dan Nock pada `controllers`, `services`, `routes`, dan `middleware`, serta terintegrasi dengan GitHub Actions ([ci.yml](../.github/workflows/ci.yml)).
 
 ---
 
@@ -33,8 +33,7 @@ Layanan REST API backend untuk aplikasi **Calorie Craft**, yang menyediakan endp
 ## 📁 Struktur Direktori
 
 ```text
-calorie-craft-backend/
-├── .github/workflows/ci.yml       # Workflow GitHub Actions (push & PR ke main/master/develop)
+backend/
 ├── controllers/
 │   ├── bmiController.js           # Handler perhitungan BMI + pengambilan resep
 │   └── recipeController.js        # Handler detail resep berdasarkan ID
@@ -85,11 +84,11 @@ Berdasarkan hasil BMI, `recipeService.js` memetakan kriteria pencarian ke Spoona
 
 ### Langkah-langkah
 
-1. **Clone repositori ini:**
+1. **Clone repositori monorepo dan masuk ke folder `backend/`:**
 
    ```bash
-   git clone https://github.com/notrizal/calorie-craft-backend.git
-   cd calorie-craft-backend
+   git clone https://github.com/notrizal/calorie-craft.git
+   cd calorie-craft/backend
    ```
 
 2. **Instal dependensi:**
@@ -140,7 +139,7 @@ Suite pengujian menggunakan **Jest**, **Supertest**, dan **Nock** (HTTP request 
 
   Laporan HTML interaktif akan dibuat di `coverage/lcov-report/index.html`.
 
-Workflow GitHub Actions pada `.github/workflows/ci.yml` berjalan otomatis pada setiap `push` dan `pull_request` ke branch `main`, `master`, atau `develop` menggunakan Node.js `18.x` dan `pnpm` v8 untuk menjalankan `pnpm test` dan `pnpm run test:coverage`.
+Workflow GitHub Actions pada [ci.yml](../.github/workflows/ci.yml) berjalan otomatis pada setiap `push` dan `pull_request` ke branch `main`, `master`, atau `develop` (ketika ada perubahan pada `backend/**` atau file workflow) menggunakan Node.js `18.x` dan `pnpm` v9 untuk menjalankan `pnpm test` dan `pnpm run test:coverage`.
 
 ---
 
