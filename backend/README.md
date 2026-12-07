@@ -4,6 +4,7 @@
 
 Layanan REST API backend untuk aplikasi **Calorie Craft**, yang menyediakan endpoint untuk menghitung Body Mass Index (BMI), merekomendasikan resep makanan yang disesuaikan dengan kategori BMI menggunakan Spoonacular API, serta mengambil detail lengkap nutrisi dan instruksi resep.
 
+🌐 **Production API:** [https://calorie-craft-backend.vercel.app/](https://calorie-craft-backend.vercel.app/)  
 🔗 **Frontend:** [frontend/](../frontend) ([README Frontend](../frontend/README.md))  
 🌐 **Frontend Live Demo:** [https://calorie-craft-frontend.netlify.app/](https://calorie-craft-frontend.netlify.app/)
 

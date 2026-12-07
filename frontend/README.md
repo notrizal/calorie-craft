@@ -110,7 +110,7 @@ frontend/
    Lalu buka `http://localhost:5500` (atau `http://127.0.0.1:5500`) di browser.
 
 > **Catatan Konfigurasi Backend:**  
-> Saat ini endpoint API pada `dist/js/indexScript.js` dan `dist/js/detail-recipesScript.js` mengarah ke layanan backend yang di-deploy di Vercel (`https://calorie-craft-backend-bjqrbfftv-rizal2214s-projects.vercel.app`). Jika ingin menghubungkannya ke instance backend lokal, ubah base URL `fetch` pada kedua file tersebut ke `http://localhost:3000`.
+> Saat ini endpoint API pada `dist/js/indexScript.js` dan `dist/js/detail-recipesScript.js` mengarah ke layanan backend yang di-deploy di Vercel (`https://calorie-craft-backend.vercel.app`). Jika ingin menghubungkannya ke instance backend lokal, ubah base URL `fetch` pada kedua file tersebut ke `http://localhost:3000`.
 
 ---
 

@@ -4,7 +4,8 @@
 
 **Calorie Craft** adalah aplikasi web rekomendasi makanan berbasis Body Mass Index (BMI) yang membantu pengguna menghitung BMI serta menemukan resep makanan dan informasi nutrisi yang sesuai dengan kategori tubuh mereka.
 
-👉 **Live Demo:** [https://calorie-craft-frontend.netlify.app/](https://calorie-craft-frontend.netlify.app/)
+👉 **Frontend Live Demo:** [https://calorie-craft-frontend.netlify.app/](https://calorie-craft-frontend.netlify.app/)  
+🚀 **Backend Production API:** [https://calorie-craft-backend.vercel.app/](https://calorie-craft-backend.vercel.app/)
 
 ---
 
@@ -112,7 +113,7 @@ Workflow GitHub Actions pada [ci.yml](./.github/workflows/ci.yml) berjalan otoma
 
 ## ☁️ Catatan Konfigurasi Hosting
 
-- **Netlify (Frontend):** Set *Publish directory* ke `frontend/dist`.
+- **Netlify (Frontend):** Set *Base directory* ke `frontend`, *Build command* ke `pnpm build`, dan *Publish directory* ke `dist`.
 - **Vercel (Backend):** Set *Root Directory* project ke `backend`.
 
 ---
